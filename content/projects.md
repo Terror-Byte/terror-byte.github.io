@@ -24,18 +24,18 @@ The full list can be found on Rustodoro's GitHub page, but here's a few examples
 
 Notable features:
 
-- Session tracking: Rustodoro saves completed work/short break/long break sessions to a SQLite database and can display to the user their sessions from the past day, week and month
-- Desktop notifications: Rustodoro sends a desktop notification when a timer has elapsed, allowing...
-- Directories: Rustodoro uses the "Directories" crate to save the config and session database in the appropriate XDG Base directory
+- **Session tracking**: Rustodoro saves completed work/short break/long break sessions to a SQLite database and can display to the user their sessions from the past day, week and month
+- **Desktop notifications**: Rustodoro sends a desktop notification when a timer has elapsed
+- **Directories**: Rustodoro uses the "Directories" crate to load/save the config and session database in the appropriate XDG Base directories
   - Config: `~/.config/rustodoro/config.toml`
   - Session DB: `~/.local/share/rustodoro/rustodoro.db`
-- Portable release: Rustodoro can be built as a portable application also, where the config and session DB are stored adjacent to the binary
+- **Portable release**: Rustodoro can be built as a portable application also, where the config and session DB are stored adjacent to the binary
 
 Technologies used:
 
 - Rust
 
-<!-- TODO: Mention that you've got releases up on GitHub if people want to try it! -->
+Releases are available on the project's GitHub page, if you'd like to give it a try!
 
 Links:\
 [GitHub](https://github.com/Terror-Byte/rustodoro)
