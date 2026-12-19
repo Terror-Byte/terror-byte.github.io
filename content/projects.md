@@ -5,24 +5,6 @@ slug = "projects"
 
 Here's a portfolio of various projects I've worked on over the past 10 years.
 
-## Godot 3D Tilemap Generator
-
-![alt text](/images/projects/godot-3d-tilemap-generator-screenshot.png)
-
-Godot 3D Tilemap Generator is, as its name suggests, a 3D tilemap generator made with the Godot game engine.
-Users can configure the width and height of the tilemap and generate 3D tilemaps that they can fly around and view.\
-At the time I began this project, I'd been tinkering with Godot for a while but had primarily worked in 2D, so I was looking for a small project to work on that would allow me to push myself and work in 3D for the first time.
-Also around that time, I'd been looking into Wave Function Collapse, a simple method of procedurally generating levels that seemed like a fun challenge.
-I decided to combine these two desires and make my Godot 3D Tilemap Generator!
-
-Technologies used:
-
-- Godot
-- GDScript
-
-Links:\
-[GitHub](https://github.com/Terror-Byte/godot-3d-tilemap-generator)
-
 ## Rustodoro
 
 ![alt text](/images/projects/rustodoro-screenshot.png)
@@ -45,6 +27,24 @@ Technologies used:
 
 Links:\
 [GitHub](https://github.com/Terror-Byte/rustodoro)
+
+## Godot 3D Tilemap Generator
+
+![alt text](/images/projects/godot-3d-tilemap-generator-screenshot.png)
+
+Godot 3D Tilemap Generator is, as its name suggests, a 3D tilemap generator made with the Godot game engine.
+Users can configure the width and height of the tilemap and generate 3D tilemaps that they can fly around and view.\
+At the time I began this project, I'd been tinkering with Godot for a while but had primarily worked in 2D, so I was looking for a small project to work on that would allow me to push myself and work in 3D for the first time.
+Also around that time, I'd been looking into Wave Function Collapse, a simple method of procedurally generating levels that seemed like a fun challenge.
+I decided to combine these two desires and make my Godot 3D Tilemap Generator!
+
+Technologies used:
+
+- Godot
+- GDScript
+
+Links:\
+[GitHub](https://github.com/Terror-Byte/godot-3d-tilemap-generator)
 
 ## Unreal Invdrs
 
@@ -194,4 +194,3 @@ Technologies used:
 
 Links:\
 [Youtube](https://youtu.be/JYS5JhI4UZE)
-
