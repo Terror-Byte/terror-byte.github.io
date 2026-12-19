@@ -12,7 +12,7 @@ Here's a portfolio of various projects I've worked on over the past 10 years.
 Rustodoro is a command-line pomodoro timer application written in Rust.
 
 My goal with Rustodoro was to write a simple command-line application that I'd find personally useful, with a small enough scope to be considered "finished" fairly quickly, but with enough room to keep working on it if I felt like it.
-One of my goals was to ensure that Rustodoro stayed lightweight and simple to use - currently there's only 8 commands, allowing the user to start timers and configure the timers to suit their working patterns.
+One of my goals was to ensure that Rustodoro stayed lightweight and simple to use - currently there's only 13 commands, allowing the user to start timers, configure the timers to suit their working patterns and view their completed sessions for the past day/week/month.
 
 Rustodoro is used by executing `rustodoro` in a terminal, followed by the desired command.\
 The full list can be found on Rustodoro's GitHub page, but here's a few examples:
@@ -20,10 +20,22 @@ The full list can be found on Rustodoro's GitHub page, but here's a few examples
 - `rustodoro work`: Start a work timer
 - `rustodoro short-break`: Start a short break
 - `rustodoro set-work-time -m 25`: Set the work timer to 25 minutes
+- `rustodoro display-pomodoros week`: Display completed work sessions ("pomodoros") from the past week
+
+Notable features:
+
+- Session tracking: Rustodoro saves completed work/short break/long break sessions to a SQLite database and can display to the user their sessions from the past day, week and month
+- Desktop notifications: Rustodoro sends a desktop notification when a timer has elapsed, allowing...
+- Directories: Rustodoro uses the "Directories" crate to save the config and session database in the appropriate XDG Base directory
+  - Config: `~/.config/rustodoro/config.toml`
+  - Session DB: `~/.local/share/rustodoro/rustodoro.db`
+- Portable release: Rustodoro can be built as a portable application also, where the config and session DB are stored adjacent to the binary
 
 Technologies used:
 
 - Rust
+
+<!-- TODO: Mention that you've got releases up on GitHub if people want to try it! -->
 
 Links:\
 [GitHub](https://github.com/Terror-Byte/rustodoro)
