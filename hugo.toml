@@ -142,11 +142,11 @@ url = "https://github.com/Terror-Byte"
 # weight = 2
 # url = "https://gitlab.com/johndoe/"
 
-[[params.social]]
-name = "Twitter"
-icon = "fa-brands fa-x-twitter fa-2x"
-weight = 3
-url = "https://twitter.com/liamniisan_"
+# [[params.social]]
+# name = "Twitter"
+# icon = "fa-brands fa-x-twitter fa-2x"
+# weight = 3
+# url = "https://twitter.com/liamniisan_"
 
 [[params.social]]
 name = "LinkedIn"
@@ -190,3 +190,4 @@ url = "projects/"
 # name = "Contact me"
 # weight = 5
 # url = "contact/"
+
